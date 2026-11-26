@@ -84,26 +84,26 @@ The exported `X` and `y` arrays use `float32` and retain the original values and
 
 ```text
 .
-??? Readme.md
-??? requirements.txt
-??? .gitignore
-??? data/                     # Ten feature files and their shared dates
-?   ??? skt.npz
-?   ??? u10.npz
-?   ??? v10.npz
-?   ??? t2m.npz
-?   ??? d2m.npz
-?   ??? tcc.npz
-?   ??? sp.npz
-?   ??? tp.npz
-?   ??? ssrd.npz
-?   ??? blh.npz
-?   ??? dates.npz
-??? notebooks/
-?   ??? pre_processing.py     # Inspect or regenerate the prepared files
-?   ??? project_weather.ipynb # Original project brief and teaching credits
-??? assets/
-    ??? city_correlations.png
+|-- Readme.md
+|-- requirements.txt
+|-- .gitignore
+|-- data/                     # Ten feature files and their shared dates
+|   |-- skt.npz
+|   |-- u10.npz
+|   |-- v10.npz
+|   |-- t2m.npz
+|   |-- d2m.npz
+|   |-- tcc.npz
+|   |-- sp.npz
+|   |-- tp.npz
+|   |-- ssrd.npz
+|   |-- blh.npz
+|   `-- dates.npz
+|-- notebooks/
+|   |-- pre_processing.py     # Inspect or regenerate the prepared files
+|   `-- project_weather.ipynb # Original project brief and teaching credits
+`-- assets/
+    `-- city_correlations.png
 ```
 
 The published `data/` folder contains only the ten feature archives and `dates.npz`. Raw NetCDF files, earlier CSV exports and the original archive are excluded from Git.
