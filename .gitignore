@@ -1,0 +1,15 @@
+# Publish the prepared NumPy files, keeping raw data and CSV exports local.
+/data/*
+!/data/*.npz
+
+# Earlier working files are kept locally outside the published structure.
+/transformed_data/
+/pre_processing.ipynb
+/project_weather.ipynb
+/SKILL.md
+/scripts/
+
+# Local Python and notebook files.
+.venv/
+__pycache__/
+.ipynb_checkpoints/
