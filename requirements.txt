@@ -4,3 +4,7 @@ matplotlib
 xarray
 netCDF4
 jupyterlab
+scikit-learn
+xgboost
+joblib
+threadpoolctl
