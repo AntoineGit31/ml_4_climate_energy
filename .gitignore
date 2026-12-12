@@ -9,6 +9,10 @@
 /SKILL.md
 /scripts/
 
+# Publish only the final presentation, keeping its sources and build files local.
+/presentation/*
+!/presentation/weather_reconstruction.pdf
+
 # Local Python and notebook files.
 .venv/
 __pycache__/
